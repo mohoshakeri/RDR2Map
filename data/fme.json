@@ -1,0 +1,165 @@
+{
+    "updated": 1633776073,
+    "hash": "AEADA2BBE09870299775E06D5DFE2CD69017959E",
+    "default": {
+        "00:00": {
+            "name": "fme_cold_dead_hands"
+        },
+        "00:45": {
+            "name": "fme_railroad_baron"
+        },
+        "01:30": {
+            "name": "fme_challenges",
+            "variation": "fme_challenge_wild_animals_kills"
+        },
+        "02:15": {
+            "name": "fme_fools_gold"
+        },
+        "03:00": {
+            "name": "fme_challenges"
+        },
+        "03:45": {
+            "name": "fme_wildlife_photographer"
+        },
+        "04:30": {
+            "name": "fme_king_of_the_castle"
+        },
+        "05:15": {
+            "name": "fme_challenges",
+            "variation": "fme_challenge_lake_fishing"
+        },
+        "06:00": {
+            "name": "fme_dispatch_rider"
+        },
+        "06:45": {
+            "name": "fme_challenges"
+        },
+        "07:30": {
+            "name": "fme_wildlife_photographer"
+        },
+        "08:15": {
+            "name": "fme_railroad_baron"
+        },
+        "09:00": {
+            "name": "fme_master_archer"
+        },
+        "09:45": {
+            "name": "fme_wildlife_photographer"
+        },
+        "10:30": {
+            "name": "fme_challenges",
+            "variation": "fme_challenge_swamp_fishing"
+        },
+        "11:15": {
+            "name": "fme_king_of_the_castle"
+        },
+        "12:00": {
+            "name": "fme_cold_dead_hands"
+        },
+        "12:45": {
+            "name": "fme_railroad_baron"
+        },
+        "13:30": {
+            "name": "fme_challenges",
+            "variation": "fme_challenge_wild_animals_kills"
+        },
+        "14:15": {
+            "name": "fme_fools_gold"
+        },
+        "15:00": {
+            "name": "fme_challenges"
+        },
+        "15:45": {
+            "name": "fme_wildlife_photographer"
+        },
+        "16:30": {
+            "name": "fme_king_of_the_castle"
+        },
+        "17:15": {
+            "name": "fme_challenges",
+            "variation": "fme_challenge_lake_fishing"
+        },
+        "18:00": {
+            "name": "fme_dispatch_rider"
+        },
+        "18:45": {
+            "name": "fme_challenges"
+        },
+        "19:30": {
+            "name": "fme_wildlife_photographer"
+        },
+        "20:15": {
+            "name": "fme_railroad_baron"
+        },
+        "21:00": {
+            "name": "fme_master_archer"
+        },
+        "21:45": {
+            "name": "fme_wildlife_photographer"
+        },
+        "22:30": {
+            "name": "fme_challenges",
+            "variation": "fme_challenge_swamp_fishing"
+        },
+        "23:15": {
+            "name": "fme_king_of_the_castle"
+        }
+    },
+    "themed": {
+        "00:22": {
+            "name": "fme_role_protect_legendary_animal"
+        },
+        "01:52": {
+            "name": "fme_role_day_of_reckoning"
+        },
+        "03:22": {
+            "name": "fme_role_animal_tagging"
+        },
+        "04:52": {
+            "name": "fme_role_manhunt"
+        },
+        "06:22": {
+            "name": "fme_role_trade_route"
+        },
+        "07:52": {
+            "name": "fme_role_condor_egg"
+        },
+        "09:22": {
+            "name": "fme_role_day_of_reckoning"
+        },
+        "10:52": {
+            "name": "fme_role_protect_legendary_animal"
+        },
+        "12:22": {
+            "name": "fme_role_manhunt"
+        },
+        "13:52": {
+            "name": "fme_role_salvage"
+        },
+        "15:22": {
+            "name": "fme_role_day_of_reckoning"
+        },
+        "16:52": {
+            "name": "fme_role_animal_tagging"
+        },
+        "18:22": {
+            "name": "fme_role_manhunt"
+        },
+        "19:52": {
+            "name": "fme_role_trade_route"
+        },
+        "21:22": {
+            "name": "fme_role_condor_egg"
+        },
+        "22:52": {
+            "name": "fme_role_day_of_reckoning"
+        }
+    },
+    "meta": {
+        "documentation": "https://rdo.gg/api#tag/free-roam-events",
+        "provider": "Senexis",
+        "special_thanks": [
+            "Alloc8or"
+        ]
+    }
+}

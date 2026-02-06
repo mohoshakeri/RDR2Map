@@ -1,0 +1,9 @@
+.DS_Store
+.idea/
+desktop.ini
+node_modules/
+
+# Screenshot stuff.
+_long/
+_short/
+_manifest.json

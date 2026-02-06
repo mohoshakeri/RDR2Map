@@ -1,0 +1,779 @@
+{
+    "date": "2026-02-06",
+    "data": {
+        "general": {
+            "id": "57b5eac20086433ab59693524c175ea0",
+            "templateId": "FEATURE_PM_DAILY_CHALLENGES",
+            "role": "CHARACTER_RANK",
+            "startTime": 1770357600,
+            "endTime": 1770444000,
+            "challenges": [
+                {
+                    "id": "MPDC_AnimalsSkinned_Chicken_00",
+                    "desiredGoal": 5,
+                    "goalType": "INT",
+                    "displayType": "DISPLAY_DEFAULT",
+                    "description": {
+                        "label": "MPGC_CHICKENS_SKINNED",
+                        "formatLabel": "ACMP_DC_PLAYER_MENU",
+                        "localized": "Chickens skinned",
+                        "localizedFull": "0\/5 Chickens skinned"
+                    }
+                },
+                {
+                    "id": "MPDC_Customization_BeltBuckle_00",
+                    "desiredGoal": 1,
+                    "goalType": "INT",
+                    "displayType": "DISPLAY_DEFAULT",
+                    "description": {
+                        "label": "MPGC_CUSTOMIZATION_BELT_BUCKLE",
+                        "formatLabel": "ACMP_DC_PLAYER_MENU",
+                        "localized": "Belt Buckle updated",
+                        "localizedFull": "0\/1 Belt Buckle updated"
+                    }
+                },
+                {
+                    "id": "MPDC_FishCaught_Any_00",
+                    "desiredGoal": 10,
+                    "goalType": "INT",
+                    "displayType": "DISPLAY_DEFAULT",
+                    "description": {
+                        "label": "MPGC_FISH_CAUGHT",
+                        "formatLabel": "ACMP_DC_PLAYER_MENU",
+                        "localized": "Fish caught",
+                        "localizedFull": "0\/10 Fish caught"
+                    }
+                },
+                {
+                    "id": "MPDC_HerbsPicked_AlaskanGinseng_00",
+                    "desiredGoal": 5,
+                    "goalType": "INT",
+                    "displayType": "DISPLAY_DEFAULT",
+                    "description": {
+                        "label": "MPGC_ALASKAN_GINSENG_PICKED",
+                        "formatLabel": "ACMP_DC_PLAYER_MENU",
+                        "localized": "Alaskan Ginseng picked",
+                        "localizedFull": "0\/5 Alaskan Ginseng picked"
+                    }
+                },
+                {
+                    "id": "MPDC_Horse_Jump_HorseToWagon_00",
+                    "desiredGoal": 1,
+                    "goalType": "INT",
+                    "displayType": "DISPLAY_DEFAULT",
+                    "description": {
+                        "label": "MPGC_HORSE_JUMP_TO_WAGON",
+                        "formatLabel": "ACMP_DC_PLAYER_MENU",
+                        "localized": "Jumped from a horse to a moving wagon",
+                        "localizedFull": "0\/1 Jumped from a horse to a moving wagon"
+                    }
+                },
+                {
+                    "id": "MPDC_PlayersKilled_Headshot_Fme_00",
+                    "desiredGoal": 3,
+                    "goalType": "INT",
+                    "displayType": "DISPLAY_DEFAULT",
+                    "description": {
+                        "label": "MPGC_PLAYERS_HEADSHOT_FME",
+                        "formatLabel": "ACMP_DC_PLAYER_MENU",
+                        "localized": "Player headshot kills in Free Roam Events",
+                        "localizedFull": "0\/3 Player headshot kills in Free Roam Events"
+                    }
+                },
+                {
+                    "id": "MPDC_UGC_Series_Takeover_Attempt_00",
+                    "desiredGoal": 1,
+                    "goalType": "INT",
+                    "displayType": "DISPLAY_DEFAULT",
+                    "description": {
+                        "label": "MPGC_SERIES_TAKEOVER_ATTEMPTS",
+                        "formatLabel": "ACMP_DC_PLAYER_MENU",
+                        "localized": "Finish Showdown in Takeover Series",
+                        "localizedFull": "0\/1 Finish Showdown in Takeover Series"
+                    }
+                }
+            ]
+        },
+        "easy": [
+            {
+                "id": "7ebe289870dd4955a57654e057775e0e",
+                "templateId": "FEATURE_PM_DAILY_ROLE_BOUNTY_HUNTER_CHALLENGES",
+                "role": "CHARACTER_RANK_BOUNTY_HUNTER",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Bounty_Completed_WithPosse_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_BOUNTY_COMPLETED_POSSE_MEMBER",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Bounty completed with at least one other Posse Member",
+                            "localizedFull": "0\/1 Bounty completed with at least one other Posse Member"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Bounty_General_Delivered_Timed_Easy_00",
+                        "desiredGoal": 180000,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_AS_BOOL",
+                        "description": {
+                            "label": "MPRC_BOUNTY_GENERAL_DELIVERED_TIMED_EASY",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Bounty hunt completed with 3 min or more left",
+                            "localizedFull": "0\/1 Bounty hunt completed with 3 min or more left"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Bounty_Used_Lasso_Horseback_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_BOUNTY_USED_LASSO_HORSEBACK",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Bounty targets lassoed from horseback",
+                            "localizedFull": "0\/1 Bounty targets lassoed from horseback"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "f3f7d86025434ecfabc77c2aa659ec26",
+                "templateId": "FEATURE_PM_DAILY_ROLE_TRADER_CHALLENGES",
+                "role": "CHARACTER_RANK_TRADER",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Trader_Goods_Sold_Far_Away_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_TRADER_GOODS_SOLD_FAR_AWAY",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Goods sold to distant buyer",
+                            "localizedFull": "0\/1 Goods sold to distant buyer"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Trader_Goods_Sold_Local_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_TRADER_GOODS_SOLD_LOCAL",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Goods sold to local buyer",
+                            "localizedFull": "0\/1 Goods sold to local buyer"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Trader_Resupply_Completed_Timed_Easy_00",
+                        "desiredGoal": 180000,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_AS_BOOL",
+                        "description": {
+                            "label": "MPRC_TRADER_RESUPPLY_COMPLETED_TIMED_EASY",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Resupply completed with 3 mins left",
+                            "localizedFull": "0\/1 Resupply completed with 3 mins left"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "817c7e19d1f148cda243d55715a41576",
+                "templateId": "FEATURE_PM_DAILY_ROLE_COLLECTOR_CHALLENGES",
+                "role": "CHARACTER_RANK_COLLECTOR",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Collector_Antique_Bottles_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_COLLECTOR_ANTIQUE_BOTTLES_FOUND",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Antique Alcohol Bottles found",
+                            "localizedFull": "0\/1 Antique Alcohol Bottles found"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Collector_Coins_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_COLLECTOR_COINS_FOUND",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Coins found",
+                            "localizedFull": "0\/1 Coins found"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Collector_Used_Maps_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_COLLECTOR_USED_MAP",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Collector Maps used",
+                            "localizedFull": "0\/1 Collector Maps used"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "f68a496434fb41a1b017eb69abcfad6b",
+                "templateId": "FEATURE_PM_DAILY_ROLE_MOONSHINER_CHALLENGES",
+                "role": "CHARACTER_RANK_MOONSHINER",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Moonshiner_Marketing_Mission_Completed_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_MOONSHINER_MARKETING_MISSION_COMPLETED",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Moonshine Bootlegger Missions completed",
+                            "localizedFull": "0\/1 Moonshine Bootlegger Missions completed"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Moonshiner_Moonshine_Drank_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_MOONSHINER_MOONSHINE_DRANK_EASY",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Drank own weak or higher strength moonshine",
+                            "localizedFull": "0\/1 Drank own weak or higher strength moonshine"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Moonshiner_Moonshine_Sold_Buyer_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_MOONSHINER_MOONSHINE_SOLD_BUYER",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Moonshine of any type sold to a buyer",
+                            "localizedFull": "0\/1 Moonshine of any type sold to a buyer"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "a86d7cc246f74f139b04c0c46dba8f50",
+                "templateId": "FEATURE_PM_DAILY_ROLE_NATURALIST_CHALLENGES",
+                "role": "CHARACTER_RANK_NATURALIST",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Naturalist_Animals_NotKilled_Timed_Easy_00",
+                        "desiredGoal": 1440000,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_AS_BOOL",
+                        "description": {
+                            "label": "MPRC_NATURALIST_DONT_KILL_ANIMALS_EASY",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Don't kill an animal for 12 game hours",
+                            "localizedFull": "0\/1 Don't kill an animal for 12 game hours"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Naturalist_Crafted_Blending_Tonic_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_NATURALIST_CRAFTED_BLENDING_TONIC",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Blending Tonics crafted or used",
+                            "localizedFull": "0\/1 Blending Tonics crafted or used"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Naturalist_Photo_Animal_Legendary_Easy_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_NATURALIST_PHOTO_ANIMAL_LEGENDARY",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Legendary Animals photographed",
+                            "localizedFull": "0\/1 Legendary Animals photographed"
+                        }
+                    }
+                ]
+            }
+        ],
+        "med": [
+            {
+                "id": "58061d7a11914b3dbedbe1bc86a8e5b8",
+                "templateId": "FEATURE_PM_DAILY_ROLE_BOUNTY_HUNTER_CHALLENGES",
+                "role": "CHARACTER_RANK_BOUNTY_HUNTER",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Bounty_General_Delivered_Med_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_BOUNTY_GENERAL_DELIVERED",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Bounty targets brought in",
+                            "localizedFull": "0\/2 Bounty targets brought in"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Bounty_Location_NewHanover_Med_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_BOUNTY_LOCATION_NEW_HANOVER",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Bounties brought in from New Hanover posters",
+                            "localizedFull": "0\/2 Bounties brought in from New Hanover posters"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Bounty_Target_Photographed_Med_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_BOUNTY_TARGET_PHOTOGRAPHED_ALIVE",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Living bounty targets in a photograph",
+                            "localizedFull": "0\/2 Living bounty targets in a photograph"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "39c6f51043444c95aa55df69bed9f3ab",
+                "templateId": "FEATURE_PM_DAILY_ROLE_TRADER_CHALLENGES",
+                "role": "CHARACTER_RANK_TRADER",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Trader_Resupply_Completed_Med_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_TRADER_RESUPPLY_COMPLETED",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Resupply missions completed",
+                            "localizedFull": "0\/2 Resupply missions completed"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Trader_Stew_Eaten_Med_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_TRADER_STEW_EATEN",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Camp Stews eaten",
+                            "localizedFull": "0\/2 Camp Stews eaten"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Trader_Supplies_Donated_Animal_Large_Med_00",
+                        "desiredGoal": 4,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_TRADER_SUPPLIES_DONATED_ANIMAL_LARGE",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Large animal carcasses donated to Cripps",
+                            "localizedFull": "0\/4 Large animal carcasses donated to Cripps"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "09aabff26dea480e92bf70fc789af8e6",
+                "templateId": "FEATURE_PM_DAILY_ROLE_COLLECTOR_CHALLENGES",
+                "role": "CHARACTER_RANK_COLLECTOR",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Collector_Tarot_Cards_Found_Med_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_COLLECTOR_TAROT_CARDS_FOUND",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Tarot Cards found",
+                            "localizedFull": "0\/2 Tarot Cards found"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Collector_Used_Shovel_Med_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_COLLECTOR_USED_SHOVEL",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Collectibles found with a Shovel",
+                            "localizedFull": "0\/2 Collectibles found with a Shovel"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Collector_Wild_Flowers_Found_Med_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_COLLECTOR_WILD_FLOWERS_FOUND",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "American Wild Flowers found",
+                            "localizedFull": "0\/2 American Wild Flowers found"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "846064054b424a3f8d8002d39fc13edc",
+                "templateId": "FEATURE_PM_DAILY_ROLE_MOONSHINER_CHALLENGES",
+                "role": "CHARACTER_RANK_MOONSHINER",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Moonshiner_Money_Made_Med_00",
+                        "desiredGoal": 10000,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_CASH",
+                        "description": {
+                            "label": "MPRC_MOONSHINER_MONEY_MADE",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Money made from moonshine sold",
+                            "localizedFull": "0\u00a2\/$100.00 Money made from moonshine sold"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Moonshiner_Recipe_Completed_Med_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_MOONSHINER_RECIPE_COMPLETED_MED",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Completed improved or better moonshine recipe",
+                            "localizedFull": "0\/1 Completed improved or better moonshine recipe"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Moonshiner_Travel_Wagon_Med_00",
+                        "desiredGoal": 3218.5,
+                        "goalType": "FLOAT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_MOONSHINER_TRAVEL_WAGON",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Distance Moonshine Wagon traveled on mission",
+                            "localizedFull": "0\/3218 Distance Moonshine Wagon traveled on mission"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "0330001ec4514fcfb03f6e53d85876c1",
+                "templateId": "FEATURE_PM_DAILY_ROLE_NATURALIST_CHALLENGES",
+                "role": "CHARACTER_RANK_NATURALIST",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Naturalist_Crafted_Blending_Tonic_Med_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_NATURALIST_CRAFTED_BLENDING_TONIC",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Blending Tonics crafted or used",
+                            "localizedFull": "0\/1 Blending Tonics crafted or used"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Naturalist_Crafted_Wilderness_Camp_Med_00",
+                        "desiredGoal": 5,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_NATURALIST_CRAFTED_COOKED_WILDERNESS_CAMP",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Crafted or cooked at Wilderness Camp",
+                            "localizedFull": "0\/5 Crafted or cooked at Wilderness Camp"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Naturalist_Used_Hardy_Tonic_Med_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_NATURALIST_USED_HARDY_TONIC",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Hardy Tonics used when too hot or cold",
+                            "localizedFull": "0\/1 Hardy Tonics used when too hot or cold"
+                        }
+                    }
+                ]
+            }
+        ],
+        "hard": [
+            {
+                "id": "25b6d6d92f564aad83d9aa71642104a4",
+                "templateId": "FEATURE_PM_DAILY_ROLE_BOUNTY_HUNTER_CHALLENGES",
+                "role": "CHARACTER_RANK_BOUNTY_HUNTER",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Bounty_General_Delivered_Multi_Target_Hard_00",
+                        "desiredGoal": 3,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_BOUNTY_GENERAL_DELIVERED_MULTI_TARGET",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "More than one bounty target brought in at once",
+                            "localizedFull": "0\/3 More than one bounty target brought in at once"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Bounty_Location_NewAustin_Hard_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_BOUNTY_LOCATION_NEW_AUSTIN",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Bounties brought in from New Austin posters",
+                            "localizedFull": "0\/2 Bounties brought in from New Austin posters"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Bounty_Used_Reinforced_Lasso_Hard_00",
+                        "desiredGoal": 3,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_BOUNTY_USED_REINFORCED_LASSO",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Bounty targets hogtied with a Reinforced Lasso",
+                            "localizedFull": "0\/3 Bounty targets hogtied with a Reinforced Lasso"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "c5eccb736b6e47638682dd216f64fcd5",
+                "templateId": "FEATURE_PM_DAILY_ROLE_TRADER_CHALLENGES",
+                "role": "CHARACTER_RANK_TRADER",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Trader_Goods_Sold_Local_Hard_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_TRADER_GOODS_SOLD_LOCAL",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Goods sold to local buyer",
+                            "localizedFull": "0\/2 Goods sold to local buyer"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Trader_Stew_Recipe_Completed_Hard_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_TRADER_STEW_RECIPE_COMPLETED_CRIPPS",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Cripps Special Camp Stew recipes completed",
+                            "localizedFull": "0\/1 Cripps Special Camp Stew recipes completed"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Trader_Supplies_Donated_Predator_Hard_00",
+                        "desiredGoal": 3,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_TRADER_SUPPLIES_DONATED_PREDATOR",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Donated deadly predator carcass or skin",
+                            "localizedFull": "0\/3 Donated deadly predator carcass or skin"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "90a7ad75d96b42e8b6c651ea5253a9bc",
+                "templateId": "FEATURE_PM_DAILY_ROLE_COLLECTOR_CHALLENGES",
+                "role": "CHARACTER_RANK_COLLECTOR",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Collector_Items_Collected_Hard_00",
+                        "desiredGoal": 6,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_COLLECTOR_ITEMS_COLLECTED",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Collectibles collected",
+                            "localizedFull": "0\/6 Collectibles collected"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Collector_Items_Sold_Hard_00",
+                        "desiredGoal": 3,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_COLLECTOR_ITEMS_SOLD",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Collectibles sold to Madam Nazar",
+                            "localizedFull": "0\/3 Collectibles sold to Madam Nazar"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Collector_Lost_Jewelry_Hard_00",
+                        "desiredGoal": 3,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_COLLECTOR_LOST_JEWELRY_FOUND",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Lost Jewelry found",
+                            "localizedFull": "0\/3 Lost Jewelry found"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "7482ce48baa842fda1ec0716a47ac3cf",
+                "templateId": "FEATURE_PM_DAILY_ROLE_MOONSHINER_CHALLENGES",
+                "role": "CHARACTER_RANK_MOONSHINER",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Moonshiner_Moonshine_Drank_Hard_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_MOONSHINER_MOONSHINE_DRANK_HARD",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Drank own strong moonshine",
+                            "localizedFull": "0\/1 Drank own strong moonshine"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Moonshiner_Moonshine_Sold_Buyer_Condition_Hard_00",
+                        "desiredGoal": 18,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_AS_BOOL",
+                        "description": {
+                            "label": "MPRC_MOONSHINER_MOONSHINE_SOLD_BUYER_CONDITION_HARD",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Moonshine sold with at least 18 bottles intact",
+                            "localizedFull": "0\/1 Moonshine sold with at least 18 bottles intact"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Moonshiner_Moonshine_Sold_Buyer_Timed_Hard_00",
+                        "desiredGoal": 287000,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_AS_BOOL",
+                        "description": {
+                            "label": "MPRC_MOONSHINER_MOONSHINE_SOLD_BUYER_TIMED_HARD",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Moonshine sold with 5 mins left",
+                            "localizedFull": "0\/1 Moonshine sold with 5 mins left"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "4658abfd69734c34bc547a25ab23bd85",
+                "templateId": "FEATURE_PM_DAILY_ROLE_NATURALIST_CHALLENGES",
+                "role": "CHARACTER_RANK_NATURALIST",
+                "startTime": 1770357600,
+                "endTime": 1770444000,
+                "challenges": [
+                    {
+                        "id": "MPRC_Naturalist_Photo_Animal_Legendary_Hard_00",
+                        "desiredGoal": 1,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_NATURALIST_PHOTO_ANIMAL_LEGENDARY",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Legendary Animals photographed",
+                            "localizedFull": "0\/1 Legendary Animals photographed"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Naturalist_Tranq_Animal_Revived_Hard_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_NATURALIST_TRANQ_ANIMAL_REVIVED",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Sedated animals revived",
+                            "localizedFull": "0\/2 Sedated animals revived"
+                        }
+                    },
+                    {
+                        "id": "MPRC_Naturalist_Used_Hardy_Tonic_Hard_00",
+                        "desiredGoal": 2,
+                        "goalType": "INT",
+                        "displayType": "DISPLAY_DEFAULT",
+                        "description": {
+                            "label": "MPRC_NATURALIST_USED_HARDY_TONIC",
+                            "formatLabel": "ACMP_DC_PLAYER_MENU",
+                            "localized": "Hardy Tonics used when too hot or cold",
+                            "localizedFull": "0\/2 Hardy Tonics used when too hot or cold"
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}
